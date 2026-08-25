@@ -62,7 +62,7 @@ export default function HeroSection({ onOpenDemo }) {
             data-hero-sub
             className="text-base sm:text-lg lg:text-xl text-[#5B5B63] max-w-2xl mx-auto leading-relaxed mb-10"
           >
-            Bdsofthub builds specialized digital platforms — from automated China sourcing portals and shipping systems to branded e-commerce and restaurant operations software — designed to remove manual work and let your business run itself.
+            Bdsofthub builds specialized digital platforms, from automated China sourcing portals and shipping systems to real estate ERPs, investment platforms, and custom e-commerce applications, designed to remove manual work and let your business run itself.
           </p>
 
           {/* Action CTAs */}
@@ -144,15 +144,15 @@ export default function HeroSection({ onOpenDemo }) {
                 <div className="bg-white/[0.04] rounded-xl p-3 sm:p-4 border border-white/8 hover:border-emerald-400/30 transition-colors">
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-[10px] sm:text-xs font-mono text-emerald-400 uppercase tracking-wider">
-                      POS &amp; E-Commerce
+                      Real Estate &amp; FinTech
                     </span>
                     <Cpu className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-400" />
                   </div>
                   <div className="text-sm font-semibold text-white mb-1">
-                    Sub-Second Latency
+                    Automated Portals &amp; Ledgers
                   </div>
                   <div className="text-[11px] sm:text-xs text-white/50 leading-relaxed">
-                    Zero-lag thermal KOT printing &amp; high-converting checkouts.
+                    Unit booking workflows, EMI schedules &amp; high-converting checkouts.
                   </div>
                 </div>
               </div>
@@ -187,13 +187,13 @@ export default function HeroSection({ onOpenDemo }) {
                 <Code2 className="w-3.5 h-3.5 text-[#F7941D]" /> Wholesale Importers
               </span>
               <span className="flex items-center gap-1.5">
-                <Layers className="w-3.5 h-3.5 text-[#E31E24]" /> Freight Agencies
+                <Layers className="w-3.5 h-3.5 text-[#E31E24]" /> Freight Forwarders
               </span>
               <span className="flex items-center gap-1.5 hidden sm:flex">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#F7941D]" /> D2C Retail Brands
+                <ShieldCheck className="w-3.5 h-3.5 text-[#F7941D]" /> Real Estate Developers
               </span>
               <span className="flex items-center gap-1.5">
-                <Cpu className="w-3.5 h-3.5 text-[#E31E24]" /> Hospitality Chains
+                <Cpu className="w-3.5 h-3.5 text-[#E31E24]" /> Investment Funds
               </span>
             </div>
           </div>

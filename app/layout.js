@@ -18,14 +18,16 @@ const inter = Inter({
 export const metadata = {
   title: "Bdsofthub | Software Development Farm",
   description:
-    "Bdsofthub is a software development farm building specialized digital systems — China sourcing automation, shipping logistics, e-commerce, and restaurant operations platforms engineered to run your business.",
+    "Bdsofthub is a software development farm building specialized digital systems: China sourcing automation, shipping logistics, real estate ERPs, investment management platforms, and custom e-commerce applications engineered to run your business.",
   keywords: [
     "Bdsofthub",
     "Software Development Farm",
     "1688 API Sourcing",
     "Shipping Management Software",
+    "Ship For Me Logistics",
+    "Real Estate Property Management",
+    "Investment Management System",
     "Custom E-Commerce Development",
-    "Restaurant POS Management",
     "Dhaka Software Company",
     "Full-Stack Development",
   ],
@@ -36,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Bdsofthub | Software Development Farm",
     description:
-      "Specialized digital systems for growing businesses — China sourcing automation, shipping logistics, and e-commerce platforms engineered to scale.",
+      "Specialized digital systems for growing businesses, including China sourcing automation, shipping logistics, real estate ERPs, and investment management platforms.",
     url: "https://bdsofthub.com",
     siteName: "Bdsofthub",
     images: [
@@ -44,7 +46,7 @@ export const metadata = {
         url: "/bdsofthub.png",
         width: 1200,
         height: 630,
-        alt: "Bdsofthub — Software Development Farm",
+        alt: "Bdsofthub: Software Development Farm",
       },
     ],
     locale: "en_US",
@@ -86,7 +88,7 @@ export default function RootLayout({ children }) {
     url: "https://bdsofthub.com",
     logo: "https://bdsofthub.com/bdsofthub.png",
     description:
-      "Bdsofthub is a software development farm building specialized digital systems — China sourcing automation, shipping logistics, e-commerce, and restaurant operations platforms.",
+      "Bdsofthub is a software development farm building specialized digital systems, including China sourcing automation, shipping logistics, real estate ERPs, investment management platforms, and custom e-commerce applications.",
     address: {
       "@type": "PostalAddress",
       streetAddress: "House 20, Road 12, Sector 03",

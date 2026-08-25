@@ -6,9 +6,9 @@ export const productsData = [
     badge: "Automation Core",
     icon: "Globe2",
     shortDescription:
-      "Automate wholesale sourcing directly from China via 1688.com — with real-time price and stock sync, dual China/BD warehouse barcode tracking, and a full reseller CRM.",
+      "Automate wholesale sourcing from China via 1688 with live price and stock sync, dual-warehouse barcode tracking, and reseller CRM.",
     overview:
-      "A complete end-to-end China-to-Bangladesh automated sourcing engine. It directly interfaces with the 1688 open API to extract live product listings, auto-translate specifications, calculate multi-tier RMB exchange rates and landed freight costs, and sync inventory across international clearing warehouses.",
+      "A complete end-to-end China to Bangladesh automated sourcing engine. It directly interfaces with the 1688 open API to extract live product listings, auto-translate specifications, calculate multi-tier RMB exchange rates and landed freight costs, and sync inventory across international clearing warehouses.",
     features: [
       "Real-time 1688 price & stock sync",
       "China & Bangladesh warehouse barcode scanning",
@@ -30,25 +30,25 @@ export const productsData = [
   },
   {
     id: "shipping-management",
-    title: "Shipping Management System",
+    title: "Shipping & Freight Logistics Suite",
     category: "Logistics Solution",
     badge: "Logistics Ready",
     icon: "Truck",
     shortDescription:
-      "A complete freight and shipping management platform for international importing — covering everything from sourcing and booking to customs-ready manifests.",
+      "Complete freight forwarding platform for order sourcing requests, package bookings, dual-warehouse intake, and customs manifests.",
     overview:
-      "Engineered specifically for international freight forwarders and cargo agents. Streamlines air and sea shipping workflows, generates customs-compliant manifests, manages multi-country container storage logs, and provides clients with live shipment telemetry.",
+      "Engineered specifically for international freight forwarders, cargo agents, and Ship For Me logistics providers. Streamlines order requests, parcel booking, dimensional weight (CBM) measurement, automated shipping mark assignment, warehouse QC, and customer shipment telemetry.",
     features: [
-      "Full sourcing & booking workflows",
-      "China & BD warehouse logistics coordination",
-      "Self-service client shipment portal",
-      "Dynamic weight & tariff calculator",
+      "Order sourcing request & quotation workflow",
+      "Customer package booking & shipping mark tracking",
+      "China & BD warehouse scanning and CBM measurement",
+      "Self-service client tracking portal with SMS alerts",
     ],
     technicalHighlights: [
       "Automated customs manifest generation (PDF / Excel)",
       "Live tracking telemetry with SMS & WhatsApp alert hooks",
       "Volumetric weight (CBM) vs gross weight tariff engine",
-      "Multi-branch container invoice reconciliation",
+      "Multi-branch container weight & invoice reconciliation",
     ],
     specs: {
       deliveryTime: "6 - 8 Weeks",
@@ -58,13 +58,71 @@ export const productsData = [
     },
   },
   {
+    id: "real-estate-platform",
+    title: "Real Estate & Property Management",
+    category: "Real Estate Solution",
+    badge: "Asset Intelligence",
+    icon: "Building2",
+    shortDescription:
+      "Modern real estate ERP and property portal for project listings, unit inventory, floor plans, and automated sales booking pipelines.",
+    overview:
+      "An enterprise property management ecosystem designed for real estate developers and property agencies. Features high-converting project showcases, detailed unit status tracking (Available / Booked / Sold), floor plan management, agent/buyer CRM, and automated sales reporting.",
+    features: [
+      "Project & property showcase with search & filters",
+      "Unit-level inventory management (Size, Floor, Status)",
+      "Automated booking reference & sales pipeline",
+      "Role-based access (Admin, Agent, Buyer CRM)",
+    ],
+    technicalHighlights: [
+      "Interactive floor plan viewer & instant unit status update",
+      "Automated booking reference generation & sales contract tracking",
+      "Multi-language (English + Bengali) & multi-currency support",
+      "Admin analytics dashboard with PDF/Excel/CSV export",
+    ],
+    specs: {
+      deliveryTime: "6 - 9 Weeks",
+      architecture: "Next.js 15+ App Router + Node.js + MongoDB",
+      integrations: ["Payment Gateways", "Cloudinary Image CDN", "Google Maps API", "SMS Gateway"],
+      scale: "10,000+ property units with sub-second search",
+    },
+  },
+  {
+    id: "investment-management",
+    title: "Investment Management System",
+    category: "FinTech Solution",
+    badge: "FinTech Core",
+    icon: "Landmark",
+    shortDescription:
+      "Automated investment platform for profit-sharing and fixed-return models with automated EMI schedules, payment reminders, and ledgers.",
+    overview:
+      "A specialized investment management application with integrated investor dashboards and back-office ledger controls. Supports Equity-Based (Profit Sharing) and Debt-Based (Fixed % Return) models, automated EMI calculation, payment gateway collections, automated SMS/email reminders, and scheduled investor consultations.",
+    features: [
+      "Equity profit-sharing & fixed-term return management",
+      "Automatic EMI schedule generation & ledger tracking",
+      "Multi-channel payment reminders (SMS, Email, Push)",
+      "Investor dashboard with ROI graphs & meeting scheduler",
+    ],
+    technicalHighlights: [
+      "Automated investor ledger updates upon payment confirmation",
+      "Multi-gateway checkout: bKash, Nagad, Rocket & bank slip uploads",
+      "Online (Zoom/Meet) & offline meeting booking module",
+      "Daily collection analytics, overdue alerts, and ROI calculators",
+    ],
+    specs: {
+      deliveryTime: "7 - 10 Weeks",
+      architecture: "Next.js SSR + Express Financial Ledger Engine + Redis",
+      integrations: ["bKash Tokenized", "Nagad", "Rocket", "Bank APIs", "Calendar / Meeting APIs"],
+      scale: "Enterprise financial transactions with bank-grade audit logs",
+    },
+  },
+  {
     id: "general-ecommerce",
     title: "General E-Commerce System",
     category: "E-Commerce Solution",
     badge: "High Conversion",
     icon: "ShoppingBag",
     shortDescription:
-      "A single-vendor e-commerce platform built on Node.js, Next.js, and MongoDB — made for fast-moving retail brands that need conversion, not just a storefront.",
+      "Single-vendor e-commerce platform built on Node.js and Next.js, engineered for rapid checkout conversions and automated courier delivery.",
     overview:
       "Designed for high-growth direct-to-consumer and retail brands. Engineered for lightning-fast checkouts, multi-channel marketing campaigns, automated courier parcel dispatch, and aggressive conversion rate optimization.",
     features: [
@@ -93,9 +151,9 @@ export const productsData = [
     badge: "Bespoke Scale",
     icon: "Sparkles",
     shortDescription:
-      "Fully custom e-commerce web applications for established businesses that have outgrown templates and need a platform built entirely around their brand and operations.",
+      "Bespoke web applications and e-commerce platforms engineered around your brand identity, custom workflows, and enterprise scale.",
     overview:
-      "Tailor-made for luxury, enterprise, and high-volume fashion/lifestyle brands. Every UI element, micro-interaction, database schema, and back-office integration is architected exclusively around your brand identity and complex operational requirements.",
+      "Tailor-made for luxury, enterprise, and high-volume brands. Every UI element, micro-interaction, database schema, and back-office integration is architected exclusively around your brand identity and complex operational requirements.",
     features: [
       "Bespoke full-stack build (React, Next.js, Node.js, Express, MongoDB)",
       "Custom motion design & UI engineering",
@@ -113,35 +171,6 @@ export const productsData = [
       architecture: "Headless Next.js + Microservice Node/Express + Redis",
       integrations: ["ERP Systems", "Multi-currency Stripe / SSLCommerz", "Automated Logistics", "BI Dashboards"],
       scale: "Infinite cloud scalability with global edge caching",
-    },
-  },
-  {
-    id: "restaurant-chain",
-    title: "Restaurant Chain Management",
-    category: "Restaurant Solution",
-    badge: "Zero Latency",
-    icon: "UtensilsCrossed",
-    shortDescription:
-      "An all-in-one operating system for multi-branch restaurants — unifying front-of-house ordering with back-office inventory, finance, and HR.",
-    overview:
-      "A comprehensive multi-outlet hospitality operating system. Connects QR table ordering, waiter handheld terminals, and direct thermal kitchen printer dispatch with central recipe-based inventory management, payroll, and branch telemetry.",
-    features: [
-      "Centralized multi-branch dashboard",
-      "Omnichannel POS billing (dine-in, takeaway, delivery)",
-      "End-to-end kitchen inventory & recipe-based stock control",
-      "Integrated finance & HRM suite",
-    ],
-    technicalHighlights: [
-      "Local ESC/POS network thermal printer bridge (sub-second KOT print)",
-      "Recipe-level ingredient inventory auto-deduction upon order punch",
-      "Real-time central branch revenue & cashier audit telemetry",
-      "QR table contactless ordering with digital payment split",
-    ],
-    specs: {
-      deliveryTime: "8 - 12 Weeks",
-      architecture: "Next.js Web Client + Node.js Realtime Socket Server + ESC/POS Gateway",
-      integrations: ["ESC/POS Network Printers", "Card Terminals", "bKash QR", "Delivery Aggregators"],
-      scale: "50+ physical branches per central cloud instance",
     },
   },
 ];

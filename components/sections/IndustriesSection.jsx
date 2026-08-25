@@ -4,7 +4,8 @@ import React, { useState } from "react";
 import {
   Boxes,
   Ship,
-  ChefHat,
+  Building2,
+  Landmark,
   Store,
   Factory,
   CheckCircle2,
@@ -19,7 +20,8 @@ import { industriesData } from "@/data/industries";
 const iconMap = {
   Boxes: Boxes,
   Ship: Ship,
-  ChefHat: ChefHat,
+  Building2: Building2,
+  Landmark: Landmark,
   Store: Store,
   Factory: Factory,
 };
@@ -48,7 +50,7 @@ export default function IndustriesSection({ onOpenDemo }) {
         </div>
 
         {/* Industry Domain Selector Tabs - Full container width, left-aligned, no scrollbar */}
-        <div data-reveal className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-2.5 max-w-5xl mx-auto mb-8 sm:mb-10 w-full">
+        <div data-reveal className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-2.5 max-w-5xl mx-auto mb-8 sm:mb-10 w-full">
           {industriesData.map((ind) => {
             const Icon = iconMap[ind.icon] || Boxes;
             const isSelected = selectedIndustry === ind.id;

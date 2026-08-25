@@ -4,7 +4,7 @@ export const siteConfig = {
   tagline: "SOFTWARE DEVELOPMENT FARM",
   title: "Bdsofthub | Software Development Farm",
   description:
-    "Bdsofthub is a software development farm building specialized digital systems — China sourcing automation, shipping logistics, e-commerce, and restaurant operations platforms engineered to run your business.",
+    "Bdsofthub is a software development farm building specialized digital systems, including China sourcing automation, shipping logistics, real estate ERPs, investment management platforms, and custom e-commerce applications engineered to run your business.",
   url: "https://bdsofthub.com",
   logo: "/bdsofthub.png",
   contact: {
@@ -25,21 +25,23 @@ export const siteConfig = {
   stats: [
     { value: "0+", label: "Projects Delivered", suffix: "" },
     { value: "0+", label: "Business Clients", suffix: "" },
-    { value: "5", label: "Core Products", suffix: "" },
+    { value: "6", label: "Core Products", suffix: "" },
     { value: "99.9%", label: "Platform Uptime SLA", suffix: "" },
   ],
   footerLinks: {
     products: [
       { label: "1688 API Sourcing", href: "#products" },
-      { label: "Shipping Management", href: "#products" },
+      { label: "Shipping & Freight Logistics", href: "#products" },
+      { label: "Real Estate & Property ERP", href: "#products" },
+      { label: "Investment Management", href: "#products" },
       { label: "General E-Commerce", href: "#products" },
       { label: "Custom Branded E-Commerce", href: "#products" },
-      { label: "Restaurant Management", href: "#products" },
     ],
     industries: [
       { label: "Import & Wholesale", href: "#industries" },
       { label: "Shipping & Freight", href: "#industries" },
-      { label: "Restaurant Chains", href: "#industries" },
+      { label: "Real Estate & Properties", href: "#industries" },
+      { label: "Investment & FinTech", href: "#industries" },
       { label: "Retail & E-Commerce", href: "#industries" },
       { label: "Manufacturing", href: "#industries" },
     ],

@@ -88,13 +88,13 @@ export default function FeaturedSpotlight({ onOpenDemo }) {
             Featured Pipeline
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1A1A1A] tracking-tight leading-tight mb-4">
-            1688 API Sourcing —{" "}
+            1688 API Sourcing:{" "}
             <span className="text-brand-gradient">
               From Product Discovery to Storefront in Minutes
             </span>
           </h2>
           <p className="text-base sm:text-lg text-[#5B5B63] leading-relaxed">
-            Connect directly to China&apos;s largest wholesale marketplace. Automate what used to take your team days: product discovery, translation, pricing, and catalog publishing — all in a single seamless workflow.
+            Connect directly to China&apos;s largest wholesale marketplace. Automate what used to take your team days: product discovery, translation, pricing, and catalog publishing in a single seamless workflow.
           </p>
         </div>
 

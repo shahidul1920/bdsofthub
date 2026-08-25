@@ -146,7 +146,7 @@ export default function DemoRequestModal({ isOpen, onClose, defaultProduct = "" 
                   Request a Platform Demo & Architecture Plan
                 </h2>
                 <p className="text-sm text-[#5B5B63] mt-1.5">
-                  Discuss your operational workflows directly with our system architects. No generic sales pitch — just engineering solutions.
+                  Discuss your operational workflows directly with our system architects. No generic sales pitch, just engineering solutions.
                 </p>
               </div>
 

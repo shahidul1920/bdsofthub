@@ -145,23 +145,24 @@ export default function Home() {
         });
       });
 
-      // ── Cards: staggered reveal ──
+      // ── Cards: smooth reveal with full transform clearance ──
       gsap.utils.toArray("[data-animate-cards]").forEach((container) => {
-        const cards = container.querySelectorAll("[data-card]");
-        if (cards.length === 0) return;
-
-        gsap.from(cards, {
-          scrollTrigger: {
-            trigger: container,
-            start: "top 85%",
-            toggleActions: "play none none none",
-          },
-          opacity: 0,
-          y: 30,
-          duration: 0.5,
-          stagger: 0.08,
-          ease: "power2.out",
-        });
+        gsap.fromTo(
+          container,
+          { opacity: 0, y: 24 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            ease: "power2.out",
+            clearProps: "all",
+            scrollTrigger: {
+              trigger: container,
+              start: "top 88%",
+              toggleActions: "play none none none",
+            },
+          }
+        );
       });
 
       // ── Generic reveal elements ──
