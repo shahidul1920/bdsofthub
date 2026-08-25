@@ -1,26 +1,109 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --brand-orange: #F7941D;
+  --brand-red: #E31E24;
+  --brand-charcoal: #1A1A1A;
+  --brand-slate: #5B5B63;
+  --brand-light: #F7F7F8;
+  --brand-card: #FFFFFF;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+  --color-brand-orange: #F7941D;
+  --color-brand-red: #E31E24;
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-slate: #5B5B63;
+  --color-brand-light: #F7F7F8;
+  --color-brand-dark: #121214;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  color: var(--brand-charcoal);
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Gradient Utilities */
+.bg-brand-gradient {
+  background: linear-gradient(135deg, #F7941D 0%, #E31E24 100%);
+}
+
+.bg-brand-gradient-subtle {
+  background: linear-gradient(135deg, rgba(247, 148, 29, 0.08) 0%, rgba(227, 30, 36, 0.08) 100%);
+}
+
+.text-brand-gradient {
+  background: linear-gradient(135deg, #F7941D 0%, #E31E24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-brand-gradient {
+  border-image: linear-gradient(135deg, #F7941D, #E31E24) 1;
+}
+
+/* Glassmorphism & Effects */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(26, 26, 26, 0.06);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(26, 26, 26, 0.08);
+}
+
+.card-hover-lift {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease;
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -8px rgba(247, 148, 29, 0.12), 0 8px 16px -4px rgba(26, 26, 26, 0.04);
+  border-color: rgba(247, 148, 29, 0.3);
+}
+
+.glow-pill {
+  box-shadow: 0 6px 20px -4px rgba(227, 30, 36, 0.35);
+  transition: all 0.25s ease;
+}
+
+.glow-pill:hover {
+  box-shadow: 0 8px 25px -3px rgba(227, 30, 36, 0.5);
+  transform: translateY(-1.5px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f7941d;
 }

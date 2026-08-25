@@ -1,0 +1,66 @@
+export const siteConfig = {
+  name: "Bdsofthub",
+  fullName: "Bdsofthub.com",
+  tagline: "SOFTWARE DEVELOPMENT FARM",
+  title: "Bdsofthub | Software Development Farm",
+  description:
+    "Bdsofthub is a software development farm building specialized digital systems — China sourcing automation, shipping logistics, e-commerce, and restaurant operations platforms engineered to run your business.",
+  url: "https://bdsofthub.com",
+  logo: "/bdsofthub.png",
+  contact: {
+    address: "House 20, Road 12, Sector 03, Uttara, Dhaka",
+    phone: "+880 1711 994608",
+    email: "contact@redmun.com",
+    hours: "11AM – 8PM [Sat – Thu] | Friday [Closed]",
+  },
+  navLinks: [
+    { label: "Products", href: "#products" },
+    { label: "Spotlight", href: "#spotlight" },
+    { label: "Industries", href: "#industries" },
+    { label: "Why Us", href: "#why-us" },
+    { label: "Process", href: "#process" },
+    { label: "FAQ", href: "#faq" },
+    { label: "Contact", href: "#contact" },
+  ],
+  stats: [
+    { value: "0+", label: "Projects Delivered", suffix: "" },
+    { value: "0+", label: "Business Clients", suffix: "" },
+    { value: "5", label: "Core Products", suffix: "" },
+    { value: "99.9%", label: "Platform Uptime SLA", suffix: "" },
+  ],
+  footerLinks: {
+    products: [
+      { label: "1688 API Sourcing", href: "#products" },
+      { label: "Shipping Management", href: "#products" },
+      { label: "General E-Commerce", href: "#products" },
+      { label: "Custom Branded E-Commerce", href: "#products" },
+      { label: "Restaurant Management", href: "#products" },
+    ],
+    industries: [
+      { label: "Import & Wholesale", href: "#industries" },
+      { label: "Shipping & Freight", href: "#industries" },
+      { label: "Restaurant Chains", href: "#industries" },
+      { label: "Retail & E-Commerce", href: "#industries" },
+      { label: "Manufacturing", href: "#industries" },
+    ],
+    company: [
+      { label: "About Us", href: "#why-us" },
+      { label: "Our Process", href: "#process" },
+      { label: "Tech Stack", href: "#tech-stack" },
+      { label: "FAQ", href: "#faq" },
+      { label: "Contact Us", href: "#contact" },
+    ],
+    legal: [
+      { label: "Privacy Policy", href: "#" },
+      { label: "Terms of Service", href: "#" },
+      { label: "Security Overview", href: "#" },
+      { label: "Cookie Settings", href: "#" },
+    ],
+  },
+  socialLinks: [
+    { platform: "GitHub", href: "https://github.com", icon: "Github" },
+    { platform: "LinkedIn", href: "https://linkedin.com", icon: "Linkedin" },
+    { platform: "Twitter", href: "https://twitter.com", icon: "Twitter" },
+    { platform: "Facebook", href: "https://facebook.com", icon: "Facebook" },
+  ],
+};
