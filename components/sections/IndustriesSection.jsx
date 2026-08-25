@@ -32,10 +32,10 @@ export default function IndustriesSection({ onOpenDemo }) {
   const ActiveIcon = iconMap[active.icon] || Boxes;
 
   return (
-    <section id="industries" className="py-20 lg:py-28 bg-[#F7F7F8] relative">
+    <section id="industries" className="py-16 sm:py-20 lg:py-28 bg-[#F7F7F8] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-14">
+        <div data-section-header className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
           <Badge variant="brand" className="mb-3">
             Targeted Domains
           </Badge>
@@ -47,8 +47,8 @@ export default function IndustriesSection({ onOpenDemo }) {
           </p>
         </div>
 
-        {/* Industry Domain Selector Tabs */}
-        <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-4 mb-10 no-scrollbar">
+        {/* Industry Domain Selector Tabs - Full container width, left-aligned, no scrollbar */}
+        <div data-reveal className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-2.5 max-w-5xl mx-auto mb-8 sm:mb-10 w-full">
           {industriesData.map((ind) => {
             const Icon = iconMap[ind.icon] || Boxes;
             const isSelected = selectedIndustry === ind.id;
@@ -58,18 +58,18 @@ export default function IndustriesSection({ onOpenDemo }) {
                 key={ind.id}
                 type="button"
                 onClick={() => setSelectedIndustry(ind.id)}
-                className={`flex items-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-bold tracking-wide transition-all shrink-0 cursor-pointer ${
+                className={`w-full flex items-center justify-start gap-2.5 p-3 sm:px-3.5 sm:py-3.5 rounded-xl sm:rounded-2xl text-xs sm:text-[13px] font-semibold tracking-normal transition-all cursor-pointer text-left leading-snug ${
                   isSelected
-                    ? "bg-[#1A1A1A] text-white shadow-md scale-[1.02]"
+                    ? "bg-[#1A1A1A] text-white shadow-md scale-[1.02] border border-black"
                     : "bg-white text-[#5B5B63] hover:text-[#1A1A1A] border border-[#1A1A1A]/8 hover:border-[#F7941D]/40"
                 }`}
               >
                 <Icon
-                  className={`w-4 h-4 ${
+                  className={`w-4 h-4 shrink-0 ${
                     isSelected ? "text-[#F7941D]" : "text-[#5B5B63]"
                   }`}
                 />
-                <span>{ind.title}</span>
+                <span className="line-clamp-2">{ind.title}</span>
               </button>
             );
           })}
@@ -77,7 +77,7 @@ export default function IndustriesSection({ onOpenDemo }) {
 
         {/* Active Industry Showcase Card */}
         <div className="max-w-5xl mx-auto">
-          <Card className="p-8 sm:p-12 bg-white border border-[#1A1A1A]/10 shadow-xl rounded-3xl">
+          <Card data-reveal-scale className="p-6 sm:p-8 lg:p-12 bg-white border border-[#1A1A1A]/10 shadow-xl rounded-2xl sm:rounded-3xl">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               {/* Left Details */}
               <div className="lg:col-span-7 space-y-6">

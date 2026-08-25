@@ -28,10 +28,10 @@ const iconMap = {
 
 export default function WhyChooseUsSection() {
   return (
-    <section id="why-us" className="py-20 lg:py-28 bg-white relative">
+    <section id="why-us" className="py-16 sm:py-20 lg:py-28 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div data-section-header className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <Badge variant="brand" className="mb-3">
             {whyChooseUsData.eyebrow}
           </Badge>
@@ -44,14 +44,15 @@ export default function WhyChooseUsSection() {
         </div>
 
         {/* 8-Card Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div data-animate-cards className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
           {whyChooseUsData.features.map((feature) => {
             const Icon = iconMap[feature.icon] || Code2;
 
             return (
               <Card
                 key={feature.id}
-                className="p-6 sm:p-7 bg-[#F7F7F8] hover:bg-white border border-[#1A1A1A]/6 hover:border-[#F7941D]/40 transition-all duration-300 flex flex-col justify-between"
+                data-card
+                className="p-5 sm:p-6 bg-[#F7F7F8] hover:bg-white border border-[#1A1A1A]/5 hover:border-[#F7941D]/35 transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-[#E31E24] shadow-xs mb-5 border border-[#1A1A1A]/8">

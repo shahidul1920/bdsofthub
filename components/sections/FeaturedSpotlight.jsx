@@ -77,13 +77,13 @@ export default function FeaturedSpotlight({ onOpenDemo }) {
   const current = steps[activeStep];
 
   return (
-    <section id="spotlight" className="py-20 lg:py-28 bg-white relative overflow-hidden">
+    <section id="spotlight" className="py-16 sm:py-20 lg:py-28 bg-white relative overflow-hidden">
       {/* Decorative background glow */}
       <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-gradient-to-l from-[#F7941D]/10 to-transparent rounded-full blur-3xl pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl mb-12">
+        <div data-section-header className="max-w-3xl mb-10 sm:mb-12">
           <Badge variant="brand" className="mb-3">
             Featured Pipeline
           </Badge>
@@ -99,9 +99,9 @@ export default function FeaturedSpotlight({ onOpenDemo }) {
         </div>
 
         {/* Interactive Step-by-Step Architecture Pipeline */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
           {/* Left Column: 5 Pipeline Steps List */}
-          <div className="lg:col-span-5 space-y-3">
+          <div data-reveal-left className="lg:col-span-5 space-y-2.5 sm:space-y-3">
             {steps.map((step, idx) => {
               const StepIcon = step.icon;
               const isSelected = activeStep === idx;
@@ -158,7 +158,7 @@ export default function FeaturedSpotlight({ onOpenDemo }) {
           </div>
 
           {/* Right Column: Interactive Pipeline Visualizer Console */}
-          <div className="lg:col-span-7">
+          <div data-reveal-right className="lg:col-span-7">
             <Card
               hover={false}
               className="bg-[#1A1A1A] text-white border border-white/10 rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden"

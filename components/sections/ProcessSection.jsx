@@ -29,10 +29,10 @@ const iconMap = {
 
 export default function ProcessSection({ onOpenDemo }) {
   return (
-    <section id="process" className="py-20 lg:py-28 bg-[#F7F7F8] relative">
+    <section id="process" className="py-16 sm:py-20 lg:py-28 bg-[#F7F7F8] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div data-section-header className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <Badge variant="brand" className="mb-3">
             {processData.eyebrow}
           </Badge>
@@ -45,7 +45,7 @@ export default function ProcessSection({ onOpenDemo }) {
         </div>
 
         {/* 7-Step Horizontal / Grid Pipeline */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-16">
+        <div data-animate-cards className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5 lg:gap-6 mb-12 sm:mb-16">
           {processData.steps.map((step, idx) => {
             const Icon = iconMap[step.icon] || CodeXml;
             const isLast = idx === processData.steps.length - 1;
@@ -53,7 +53,8 @@ export default function ProcessSection({ onOpenDemo }) {
             return (
               <Card
                 key={step.number}
-                className={`p-7 bg-white border border-[#1A1A1A]/8 flex flex-col justify-between ${
+                data-card
+                className={`p-5 sm:p-7 bg-white border border-[#1A1A1A]/6 flex flex-col justify-between ${
                   isLast ? "md:col-span-2 lg:col-span-3 xl:col-span-1" : ""
                 }`}
               >
@@ -84,7 +85,7 @@ export default function ProcessSection({ onOpenDemo }) {
         </div>
 
         {/* Delivery Commitment Stats & CTA */}
-        <div className="bg-white rounded-3xl p-8 sm:p-10 border border-[#1A1A1A]/10 shadow-lg flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div data-reveal-scale className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-10 border border-[#1A1A1A]/8 shadow-lg flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 w-full lg:w-auto">
             {processData.stats.map((stat, idx) => (
               <div key={idx} className="text-center lg:text-left">

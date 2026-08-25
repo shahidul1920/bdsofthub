@@ -8,10 +8,10 @@ import { techStackData } from "@/data/techStack";
 
 export default function TechStackSection() {
   return (
-    <section id="tech-stack" className="py-20 lg:py-28 bg-white relative">
+    <section id="tech-stack" className="py-16 sm:py-20 lg:py-28 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div data-section-header className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <Badge variant="brand" className="mb-3">
             {techStackData.eyebrow}
           </Badge>
@@ -24,11 +24,12 @@ export default function TechStackSection() {
         </div>
 
         {/* Tech Stack Chips & Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div data-animate-cards className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
           {techStackData.stacks.map((tech, idx) => (
             <Card
               key={idx}
-              className="p-6 bg-[#F7F7F8] hover:bg-white border border-[#1A1A1A]/6 hover:border-[#F7941D]/30 transition-all duration-300"
+              data-card
+              className="p-5 sm:p-6 bg-[#F7F7F8] hover:bg-white border border-[#1A1A1A]/5 hover:border-[#F7941D]/30 transition-all duration-300"
             >
               <div className="flex items-center justify-between mb-4">
                 <span className="text-xs font-bold font-mono px-3 py-1 bg-white text-[#1A1A1A] rounded-full border border-[#1A1A1A]/10 shadow-2xs">

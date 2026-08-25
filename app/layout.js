@@ -61,6 +61,20 @@ export const metadata = {
     icon: "/favicon.ico",
     apple: "/bdsofthub.png",
   },
+  alternates: {
+    canonical: "https://bdsofthub.com",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({ children }) {

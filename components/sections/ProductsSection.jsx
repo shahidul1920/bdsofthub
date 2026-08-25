@@ -27,10 +27,10 @@ const iconMap = {
 
 export default function ProductsSection({ onSelectProduct, onOpenDemo }) {
   return (
-    <section id="products" className="py-20 lg:py-28 bg-[#F7F7F8] relative">
+    <section id="products" className="py-16 sm:py-20 lg:py-28 bg-[#F7F7F8] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div data-section-header className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <Badge variant="brand" className="mb-3">
             Our Product Suite
           </Badge>
@@ -44,7 +44,7 @@ export default function ProductsSection({ onSelectProduct, onOpenDemo }) {
         </div>
 
         {/* Products Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div data-animate-cards className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-7">
           {productsData.map((product, idx) => {
             const Icon = iconMap[product.icon] || Layers;
             const isFeatured = idx === 0 || idx === 3;
@@ -52,7 +52,8 @@ export default function ProductsSection({ onSelectProduct, onOpenDemo }) {
             return (
               <Card
                 key={product.id}
-                className={`p-7 sm:p-8 flex flex-col justify-between h-full bg-white border border-[#1A1A1A]/8 hover:border-[#F7941D]/40 ${
+                data-card
+                className={`p-5 sm:p-7 flex flex-col justify-between h-full bg-white border border-[#1A1A1A]/6 hover:border-[#F7941D]/35 ${
                   isFeatured ? "md:col-span-1" : ""
                 }`}
               >

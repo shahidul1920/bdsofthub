@@ -9,10 +9,10 @@ import { MessageSquareQuestion } from "lucide-react";
 
 export default function FaqSection() {
   return (
-    <section id="faq" className="py-20 lg:py-28 bg-[#F7F7F8] relative">
+    <section id="faq" className="py-16 sm:py-20 lg:py-28 bg-[#F7F7F8] relative">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div data-section-header className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
           <Badge variant="brand" className="mb-3">
             {faqData.eyebrow}
           </Badge>
@@ -25,7 +25,7 @@ export default function FaqSection() {
         </div>
 
         {/* FAQ Accordion in Container */}
-        <Card className="p-6 sm:p-10 bg-white border border-[#1A1A1A]/10 shadow-lg rounded-3xl" hover={false}>
+        <Card data-reveal className="p-5 sm:p-8 lg:p-10 bg-white border border-[#1A1A1A]/8 shadow-lg rounded-2xl sm:rounded-3xl" hover={false}>
           <Accordion items={faqData.items} />
         </Card>
       </div>

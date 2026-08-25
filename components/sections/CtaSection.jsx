@@ -7,9 +7,9 @@ import Badge from "@/components/ui/Badge";
 
 export default function CtaSection({ onOpenDemo }) {
   return (
-    <section className="py-20 lg:py-28 bg-white relative overflow-hidden">
+    <section className="py-16 sm:py-20 lg:py-28 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-3xl bg-[#1A1A1A] p-8 sm:p-14 lg:p-20 text-center text-white overflow-hidden shadow-2xl border border-white/10">
+        <div data-reveal-scale className="relative rounded-2xl sm:rounded-3xl bg-[#1A1A1A] p-8 sm:p-12 lg:p-20 text-center text-white overflow-hidden shadow-2xl border border-white/10">
           {/* Ambient Accent Gradients */}
           <div className="absolute -top-24 -left-24 w-96 h-96 bg-[#F7941D]/20 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-[#E31E24]/20 rounded-full blur-3xl pointer-events-none" />
