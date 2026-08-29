@@ -1,4 +1,4 @@
-const WORDPRESS_API_URL = "http://localhost/bdsoftHub/graphql";
+const WORDPRESS_API_URL = "https://bdsoft.redmun.com/graphql";
 
 async function testWP() {
   const query = `
