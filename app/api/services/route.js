@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { getServicesFromWP } from "@/lib/wordpress";
 
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
 export async function GET() {
   try {
     const services = await getServicesFromWP();
@@ -15,3 +18,4 @@ export async function GET() {
     );
   }
 }
+
