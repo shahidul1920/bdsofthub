@@ -27,7 +27,7 @@ export default function CtaSection({ onOpenDemo }) {
             </h2>
 
             <p className="text-base sm:text-lg text-white/75 leading-relaxed mb-10">
-              Partner with Bdsofthub, your software development farm, to engineer automated sourcing portals, shipping systems, and e-commerce platforms tailored precisely to your operational workflow.
+              Partner with BdsoftHub, your software development farm, to engineer automated sourcing portals, shipping systems, and e-commerce platforms tailored precisely to your operational workflow.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
